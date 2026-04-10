@@ -1,0 +1,15 @@
+node_modules
+dist
+server/data/binder.db
+.DS_Store
+__pycache__
+*.pyc
+server/venv
+
+# Environment files with secrets
+.env
+server/.env
+client/.env
+
+# Uploaded user content
+server/uploads/
